@@ -1,0 +1,1595 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Piattaforma Socio-Assistenziale — Gestionale, Area Paziente/RSA & Operatore</title>
+  <style>
+    :root {
+      --background: #f1f5f9;
+      --card: #ffffff;
+      --border: #cbd5e1;
+      --foreground: #0f172a;
+      --muted-foreground: #475569;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    *,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.sticky{position:sticky}.inset-0{inset:0}.bottom-4{bottom:1rem}.right-4{right:1rem}.top-0{top:0}.z-40{z-index:40}.z-50{z-index:50}.m-0{margin:0}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:.25rem}.mb-2{margin-bottom:.5rem}.ml-8{margin-left:2rem}.mr-8{margin-right:2rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-2{margin-top:.5rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.min-h-screen{min-height:100vh}.w-64{width:16rem}.w-full{width:100%}.min-w-0{min-width:0}.max-w-7xl{max-width:80rem}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.max-w-xl{max-width:36rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.space-y-0\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.125rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.125rem*var(--tw-space-y-reverse))}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.space-y-1\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.375rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.375rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.self-start{align-self:flex-start}.self-center{align-self:center}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis}.truncate,.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-4{border-width:4px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138/var(--tw-border-opacity,1))}.border-amber-300{--tw-border-opacity:1;border-color:rgb(252 211 77/var(--tw-border-opacity,1))}.border-amber-600{--tw-border-opacity:1;border-color:rgb(217 119 6/var(--tw-border-opacity,1))}.border-blue-300{--tw-border-opacity:1;border-color:rgb(147 197 253/var(--tw-border-opacity,1))}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208/var(--tw-border-opacity,1))}.border-emerald-300{--tw-border-opacity:1;border-color:rgb(110 231 183/var(--tw-border-opacity,1))}.border-emerald-700{--tw-border-opacity:1;border-color:rgb(4 120 87/var(--tw-border-opacity,1))}.border-indigo-200{--tw-border-opacity:1;border-color:rgb(199 210 254/var(--tw-border-opacity,1))}.border-indigo-300{--tw-border-opacity:1;border-color:rgb(165 180 252/var(--tw-border-opacity,1))}.border-indigo-600{--tw-border-opacity:1;border-color:rgb(79 70 229/var(--tw-border-opacity,1))}.border-red-200{--tw-border-opacity:1;border-color:rgb(254 202 202/var(--tw-border-opacity,1))}.border-rose-300{--tw-border-opacity:1;border-color:rgb(253 164 175/var(--tw-border-opacity,1))}.border-sky-200{--tw-border-opacity:1;border-color:rgb(186 230 253/var(--tw-border-opacity,1))}.border-sky-600{--tw-border-opacity:1;border-color:rgb(2 132 199/var(--tw-border-opacity,1))}.border-sky-700\/60{border-color:rgba(3,105,161,.6)}.border-sky-800{--tw-border-opacity:1;border-color:rgb(7 89 133/var(--tw-border-opacity,1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240/var(--tw-border-opacity,1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225/var(--tw-border-opacity,1))}.border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85/var(--tw-border-opacity,1))}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59/var(--tw-border-opacity,1))}.border-violet-300{--tw-border-opacity:1;border-color:rgb(196 181 253/var(--tw-border-opacity,1))}.border-white\/10{border-color:hsla(0,0%,100%,.1)}.bg-\[var\(--background\)\]{background-color:var(--background)}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199/var(--tw-bg-opacity,1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36/var(--tw-bg-opacity,1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235/var(--tw-bg-opacity,1))}.bg-amber-600{--tw-bg-opacity:1;background-color:rgb(217 119 6/var(--tw-bg-opacity,1))}.bg-black\/60{background-color:rgba(0,0,0,.6)}.bg-blue-100{--tw-bg-opacity:1;background-color:rgb(219 234 254/var(--tw-bg-opacity,1))}.bg-emerald-100{--tw-bg-opacity:1;background-color:rgb(209 250 229/var(--tw-bg-opacity,1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245/var(--tw-bg-opacity,1))}.bg-emerald-500\/20{background-color:rgba(16,185,129,.2)}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105/var(--tw-bg-opacity,1))}.bg-emerald-700{--tw-bg-opacity:1;background-color:rgb(4 120 87/var(--tw-bg-opacity,1))}.bg-indigo-100{--tw-bg-opacity:1;background-color:rgb(224 231 255/var(--tw-bg-opacity,1))}.bg-indigo-50{--tw-bg-opacity:1;background-color:rgb(238 242 255/var(--tw-bg-opacity,1))}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229/var(--tw-bg-opacity,1))}.bg-red-50{--tw-bg-opacity:1;background-color:rgb(254 242 242/var(--tw-bg-opacity,1))}.bg-red-600{--tw-bg-opacity:1;background-color:rgb(220 38 38/var(--tw-bg-opacity,1))}.bg-rose-100{--tw-bg-opacity:1;background-color:rgb(255 228 230/var(--tw-bg-opacity,1))}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72/var(--tw-bg-opacity,1))}.bg-sky-100{--tw-bg-opacity:1;background-color:rgb(224 242 254/var(--tw-bg-opacity,1))}.bg-sky-50{--tw-bg-opacity:1;background-color:rgb(240 249 255/var(--tw-bg-opacity,1))}.bg-sky-600{--tw-bg-opacity:1;background-color:rgb(2 132 199/var(--tw-bg-opacity,1))}.bg-sky-700{--tw-bg-opacity:1;background-color:rgb(3 105 161/var(--tw-bg-opacity,1))}.bg-sky-800{--tw-bg-opacity:1;background-color:rgb(7 89 133/var(--tw-bg-opacity,1))}.bg-sky-900{--tw-bg-opacity:1;background-color:rgb(12 74 110/var(--tw-bg-opacity,1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.bg-violet-100{--tw-bg-opacity:1;background-color:rgb(237 233 254/var(--tw-bg-opacity,1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-white\/10{background-color:hsla(0,0%,100%,.1)}.bg-white\/15{background-color:hsla(0,0%,100%,.15)}.bg-white\/5{background-color:hsla(0,0%,100%,.05)}.p-0{padding:0}.p-2{padding:.5rem}.p-2\.5{padding:.625rem}.p-3{padding:.75rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-3\.5{padding-top:.875rem;padding-bottom:.875rem}.pb-1{padding-bottom:.25rem}.pb-2{padding-bottom:.5rem}.pt-1{padding-top:.25rem}.pt-2{padding-top:.5rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-normal{font-weight:400}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.text-\[var\(--foreground\)\]{color:var(--foreground)}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36/var(--tw-text-opacity,1))}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6/var(--tw-text-opacity,1))}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9/var(--tw-text-opacity,1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14/var(--tw-text-opacity,1))}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15/var(--tw-text-opacity,1))}.text-amber-950{--tw-text-opacity:1;color:rgb(69 26 3/var(--tw-text-opacity,1))}.text-blue-800{--tw-text-opacity:1;color:rgb(30 64 175/var(--tw-text-opacity,1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183/var(--tw-text-opacity,1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153/var(--tw-text-opacity,1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87/var(--tw-text-opacity,1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70/var(--tw-text-opacity,1))}.text-emerald-900{--tw-text-opacity:1;color:rgb(6 78 59/var(--tw-text-opacity,1))}.text-indigo-100{--tw-text-opacity:1;color:rgb(224 231 255/var(--tw-text-opacity,1))}.text-indigo-600{--tw-text-opacity:1;color:rgb(79 70 229/var(--tw-text-opacity,1))}.text-indigo-800{--tw-text-opacity:1;color:rgb(55 48 163/var(--tw-text-opacity,1))}.text-red-700{--tw-text-opacity:1;color:rgb(185 28 28/var(--tw-text-opacity,1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60/var(--tw-text-opacity,1))}.text-rose-800{--tw-text-opacity:1;color:rgb(159 18 57/var(--tw-text-opacity,1))}.text-sky-100{--tw-text-opacity:1;color:rgb(224 242 254/var(--tw-text-opacity,1))}.text-sky-200{--tw-text-opacity:1;color:rgb(186 230 253/var(--tw-text-opacity,1))}.text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252/var(--tw-text-opacity,1))}.text-sky-700{--tw-text-opacity:1;color:rgb(3 105 161/var(--tw-text-opacity,1))}.text-sky-800{--tw-text-opacity:1;color:rgb(7 89 133/var(--tw-text-opacity,1))}.text-sky-950{--tw-text-opacity:1;color:rgb(8 47 73/var(--tw-text-opacity,1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240/var(--tw-text-opacity,1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225/var(--tw-text-opacity,1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.text-slate-950{--tw-text-opacity:1;color:rgb(2 6 23/var(--tw-text-opacity,1))}.text-violet-800{--tw-text-opacity:1;color:rgb(91 33 182/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.text-white\/80{color:hsla(0,0%,100%,.8)}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.shadow{--tw-shadow:0 1px 3px 0 rgba(0,0,0,.1),0 1px 2px -1px rgba(0,0,0,.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color),0 1px 2px -1px var(--tw-shadow-color)}.shadow,.shadow-2xl{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgba(0,0,0,.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.shadow-lg,.shadow-md{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color)}.shadow-sm,.shadow-xl{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color),0 8px 10px -6px var(--tw-shadow-color)}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.hover\:border-indigo-600:hover{--tw-border-opacity:1;border-color:rgb(79 70 229/var(--tw-border-opacity,1))}.hover\:border-sky-700:hover{--tw-border-opacity:1;border-color:rgb(3 105 161/var(--tw-border-opacity,1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87/var(--tw-bg-opacity,1))}.hover\:bg-indigo-700:hover{--tw-bg-opacity:1;background-color:rgb(67 56 202/var(--tw-bg-opacity,1))}.hover\:bg-rose-700:hover{--tw-bg-opacity:1;background-color:rgb(190 18 60/var(--tw-bg-opacity,1))}.hover\:bg-sky-800:hover{--tw-bg-opacity:1;background-color:rgb(7 89 133/var(--tw-bg-opacity,1))}.hover\:bg-sky-900:hover{--tw-bg-opacity:1;background-color:rgb(12 74 110/var(--tw-bg-opacity,1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.hover\:bg-slate-700:hover{--tw-bg-opacity:1;background-color:rgb(51 65 85/var(--tw-bg-opacity,1))}.hover\:bg-slate-800:hover{--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.hover\:bg-white\/20:hover{background-color:hsla(0,0%,100%,.2)}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.hover\:underline:hover{text-decoration-line:underline}@media (min-width:640px){.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.sm\:p-5{padding:1.25rem}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}}@media (min-width:768px){.md\:col-span-2{grid-column:span 2/span 2}.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}@media (min-width:1024px){.lg\:col-span-3{grid-column:span 3/span 3}.lg\:col-span-9{grid-column:span 9/span 9}.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.lg\:flex-col{flex-direction:column}.lg\:pb-0{padding-bottom:0}}
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased min-h-screen m-0 p-0 text-xs">
+
+  <!-- ===================================================================== -->
+  <!-- TOP GLOBAL DESIGN SWITCHER (1-Click Navigation Across All 3 Systems)  -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-slate-900 text-white border-b border-slate-700 px-3 py-2.5 shadow-md">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="px-2 py-0.5 rounded bg-amber-400 text-slate-950 font-black text-xs">DEMO LIVE</span>
+        <span class="font-extrabold text-xs sm:text-sm">Passa tra le Sezioni:</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-1.5">
+        <button id="env-admin" onclick="switchEnv('admin')" class="px-3 py-1.5 rounded-xl font-extrabold text-xs transition bg-indigo-600 text-white shadow">
+          🏢 1. Gestionale Amministrazione
+        </button>
+        <button id="env-client" onclick="switchEnv('client')" class="px-3 py-1.5 rounded-xl font-extrabold text-xs transition bg-slate-800 text-slate-200 hover:bg-slate-700">
+          👥 2. Area Paziente / Caregiver / RSA
+        </button>
+        <button id="env-operator" onclick="switchEnv('operator')" class="px-3 py-1.5 rounded-xl font-extrabold text-xs transition bg-slate-800 text-slate-200 hover:bg-slate-700">
+          🤝 3. Pagina Operatore / Autista
+        </button>
+        <button onclick="resetDemo()" title="Ripristina dati demo iniziali" class="px-2.5 py-1.5 rounded-xl font-bold text-xs bg-slate-800 text-slate-300 hover:bg-rose-700 hover:text-white transition">
+          ↺ Reset
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Global Live Toast -->
+  <div id="global-toast" class="hidden fixed bottom-4 right-4 z-50 max-w-md p-3.5 rounded-2xl bg-emerald-700 text-white font-bold text-xs shadow-2xl flex items-center justify-between gap-3">
+    <span id="global-toast-text"></span>
+    <button onclick="hideToast()" class="font-black text-white/80 hover:text-white">✕</button>
+  </div>
+
+  <!-- Main Root Container -->
+  <main id="app-root" class="max-w-7xl mx-auto p-3 sm:p-5"></main>
+
+  <!-- Shared Modal Container -->
+  <div id="modal-root" class="hidden fixed inset-0 z-50 bg-black/60 p-4 flex items-center justify-center overflow-y-auto"></div>
+
+  <script>
+    const STORAGE_KEY = 'socio_sanitario_demo_db_v1';
+
+    function getInitialDb() {
+      return {
+        hotline: '+39 02 8901 2340',
+        emergencyPhone: '+39 800 991 122',
+        coopName: 'Cooperativa Socio-Assistenziale Solidale',
+
+        beneficiaries: [
+          {
+            id: 'ben-01',
+            firstName: 'Maria',
+            lastName: 'Brambilla',
+            cf: 'BRMMRA44A41F205S',
+            dob: '1944-01-15',
+            address: 'Via delle Rose 12, Rozzano (MI)',
+            wheelchair: true,
+            walker: false,
+            companion: true,
+            notes: 'Dialisi Lun/Mer/Ven presso Humanitas. Ospite condivisa con RSA Villa Serena.',
+            walletCents: 8500,
+            convEnte: 'Comune di Rozzano',
+            convLimit: 8,
+            convUsed: 2,
+            emergencyName: 'Francesca Brambilla (Figlia)',
+            emergencyPhone: '+39 347 1122334',
+            links: [
+              { account: 'caregiver', roleLabel: '👨‍👩‍👧 Familiare' },
+              { account: 'rsa', roleLabel: '🏢 Ospite RSA' }
+            ]
+          },
+          {
+            id: 'ben-02',
+            firstName: 'Giuseppe',
+            lastName: 'Brambilla',
+            cf: 'BRMGPP48M10F205P',
+            dob: '1948-08-10',
+            address: 'Via dei Pioppi 5, Milano (MI)',
+            wheelchair: false,
+            walker: true,
+            companion: false,
+            notes: 'Cammina con deambulatore pieghevole; visite cardiologiche periodiche.',
+            walletCents: 4000,
+            convEnte: null,
+            convLimit: 0,
+            convUsed: 0,
+            emergencyName: 'Francesca Brambilla (Nipote)',
+            emergencyPhone: '+39 347 1122334',
+            links: [
+              { account: 'caregiver', roleLabel: '👨‍👩‍👧 Familiare' }
+            ]
+          },
+          {
+            id: 'ben-03',
+            firstName: 'Pietro',
+            lastName: 'Verdi',
+            cf: 'VRDPTR50B12F205S',
+            dob: '1950-02-12',
+            address: 'Via Roma 4, San Donato Milanese (MI)',
+            wheelchair: false,
+            walker: false,
+            companion: false,
+            notes: 'Paziente autonomo con lieve ipovisione. Gestisce l’app in prima persona.',
+            walletCents: 2500,
+            convEnte: 'ASL Milano Sud',
+            convLimit: 6,
+            convUsed: 1,
+            emergencyName: 'Luigi Verdi (Fratello)',
+            emergencyPhone: '+39 333 4455667',
+            links: [
+              { account: 'paziente', roleLabel: '🙋 Paziente Autonomo' }
+            ]
+          }
+        ],
+
+        operators: [
+          { id: 'op-01', name: 'Mario Rossi', role: 'Autista & Accompagnatore BLSD', type: 'Dipendente', license: 'Patente B • Scad. 2030', vehicleId: 'veh-01', status: 'In Servizio', tags: ['🚐 Autista', '📋 Presidi'] },
+          { id: 'op-02', name: 'Luigi Volontari', role: 'Autista Volontario', type: 'Volontario', license: 'Patente B • Scad. 2029', vehicleId: 'veh-03', status: 'Disponibile', tags: ['🚐 Autista', '📋 Presidi'] },
+          { id: 'op-03', name: 'Elena Bianchi', role: 'Operatrice Qualificata OSA / OSS', type: 'Dipendente', license: 'Attestato Regionale OSS', vehicleId: null, status: 'In Servizio', tags: ['🩺 OSA / OSS', '🏡 Domiciliare'] },
+          { id: 'op-04', name: 'Sofia Conti', role: 'Operatore di Compagnia & Babysitter', type: 'Collaboratrice', license: 'Cert. Primo Soccorso Ped.', vehicleId: null, status: 'Disponibile', tags: ['🤝 Op. Compagnia', '🧸 Babysitter'] },
+          { id: 'op-05', name: 'Anna Russo', role: 'Badante & Assistente Familiare', type: 'Dipendente', license: 'Formazione Cura Persona', vehicleId: null, status: 'In Servizio', tags: ['🏠 Badante', '🏡 Domiciliare'] }
+        ],
+
+        vehicles: [
+          { id: 'veh-01', plate: 'GE234AM', model: 'Fiat Doblò XL Tetto Alto', seats: 4, ramp: true, stretcher: false, status: 'active', expiry: '11/2027' },
+          { id: 'veh-02', plate: 'FP789RT', model: 'Renault Master Allestito Disabili', seats: 6, ramp: true, stretcher: true, status: 'active', expiry: '08/2027' },
+          { id: 'veh-03', plate: 'DS456YZ', model: 'Toyota Yaris Cross Hybrid', seats: 4, ramp: false, stretcher: false, status: 'active', expiry: '05/2028' }
+        ],
+
+        bookings: [
+          {
+            id: 'bk-01',
+            code: 'SRV-2026-0001',
+            benId: 'ben-01',
+            requestedBy: 'Francesca Brambilla (Familiare)',
+            kind: 'corsa',
+            subtypeLabel: '🚗 Accompagnami',
+            status: 'in_attesa',
+            time: '09:30',
+            pickup: 'Via delle Rose 12, Rozzano (MI)',
+            dropoff: 'Istituto Clinico Humanitas, Rozzano — Centro Dialisi',
+            notes: 'Piano 2, necessaria pedana per sedia a rotelle.',
+            wheelchair: true,
+            operatorId: null,
+            vehicleId: null,
+            amountCents: 2020,
+            paymentMethod: 'convenzione',
+            paymentStatus: 'Convenzione Rozzano'
+          },
+          {
+            id: 'bk-02',
+            code: 'DOM-2026-0101',
+            benId: 'ben-01',
+            requestedBy: 'RSA Residenza Villa Serena (P.IVA 08976543211)',
+            kind: 'domiciliare',
+            subtypeLabel: '🤝 Operatore di Compagnia',
+            status: 'autista_assegnato',
+            time: '14:30',
+            pickup: 'Via delle Rose 12, Rozzano (MI)',
+            dropoff: 'Via delle Rose 12, Rozzano (MI)',
+            notes: 'Assistenza pomeridiana (2 ore): vigilanza attiva, compagnia e supporto merenda.',
+            wheelchair: true,
+            operatorId: 'op-04',
+            vehicleId: null,
+            amountCents: 2800,
+            paymentMethod: 'pos',
+            paymentStatus: 'Da saldare POS / SDI'
+          },
+          {
+            id: 'bk-03',
+            code: 'SRV-2026-0003',
+            benId: 'ben-03',
+            requestedBy: 'Pietro Verdi (Paziente Autonomo)',
+            kind: 'corsa',
+            subtypeLabel: '🚗 Accompagnami',
+            status: 'autista_assegnato',
+            time: '11:00',
+            pickup: 'Via Roma 4, San Donato Milanese (MI)',
+            dropoff: 'Policlinico San Donato, Piazza Malan 2',
+            notes: 'Attende al portone principale.',
+            wheelchair: false,
+            operatorId: 'op-01',
+            vehicleId: 'veh-01',
+            amountCents: 1200,
+            paymentMethod: 'wallet',
+            paymentStatus: 'Addebito Wallet'
+          },
+          {
+            id: 'bk-04',
+            code: 'PRAT-2026-0201',
+            benId: 'ben-02',
+            requestedBy: 'Francesca Brambilla (Familiare)',
+            kind: 'pratiche',
+            subtypeLabel: '📋 Disbrigo Pratiche & Presidi',
+            status: 'confermata',
+            time: '16:00',
+            pickup: 'Farmacia Comunale Centrale, Rozzano',
+            dropoff: 'Via dei Pioppi 5, Milano (MI)',
+            notes: 'Ritiro farmaci salvavita e presidi con ricetta elettronica NRE.',
+            wheelchair: false,
+            operatorId: null,
+            vehicleId: null,
+            amountCents: 850,
+            paymentMethod: 'wallet',
+            paymentStatus: 'Addebito Wallet'
+          },
+          {
+            id: 'bk-05',
+            code: 'DOM-2026-0105',
+            benId: 'ben-01',
+            requestedBy: 'Francesca Brambilla (Familiare)',
+            kind: 'domiciliare',
+            subtypeLabel: '🩺 Operatore OSA / OSS',
+            status: 'in_corso',
+            time: '08:15',
+            pickup: 'Via delle Rose 12, Rozzano (MI)',
+            dropoff: 'Via delle Rose 12, Rozzano (MI)',
+            notes: 'Igiene mattutina qualificata e mobilizzazione assistita.',
+            wheelchair: true,
+            operatorId: 'op-03',
+            vehicleId: null,
+            amountCents: 3200,
+            paymentMethod: 'pos',
+            paymentStatus: 'Da saldare POS a fine turno'
+          }
+        ],
+
+        chats: {
+          'bk-02': [
+            { sender: 'RSA Villa Serena', role: 'client', text: 'Buongiorno, la sig.ra Maria rientra alle 14:15 dal centro diurno.', time: '10:12' },
+            { sender: 'Chiara (Segreteria)', role: 'admin', text: 'Perfetto! Abbiamo assegnato Sofia Conti come Operatore di Compagnia per le 14:30.', time: '10:15' }
+          ],
+          'bk-03': [
+            { sender: 'Pietro Verdi', role: 'client', text: 'Scendo 5 minuti prima al portone.', time: '09:40' },
+            { sender: 'Mario Rossi (Autista)', role: 'operator', text: 'Grazie sig. Pietro, sarò puntuale con il Fiat Doblò!', time: '09:42' }
+          ],
+          'bk-05': [
+            { sender: 'Elena Bianchi (OSA/OSS)', role: 'operator', text: '🏠 Sono arrivata al domicilio, inizio turno assistenziale.', time: '08:14' }
+          ]
+        }
+      };
+    }
+
+    function loadDb() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) return JSON.parse(raw);
+      } catch (e) {}
+      return getInitialDb();
+    }
+
+    let db = loadDb();
+
+    function saveDb() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(db));
+      } catch (e) {}
+    }
+
+    window.addEventListener('storage', (ev) => {
+      if (ev.key === STORAGE_KEY && ev.newValue) {
+        try {
+          db = JSON.parse(ev.newValue);
+          render();
+        } catch (e) {}
+      }
+    });
+
+    function resetDemo() {
+      db = getInitialDb();
+      saveDb();
+      render();
+      showToast('Dati dimostrativi ripristinati allo stato iniziale!');
+    }
+
+    function envFromHash() {
+      const h = (window.location.hash || '').toLowerCase();
+      if (h.includes('paziente') || h.includes('caregiver') || h.includes('rsa')) return 'client';
+      if (h.includes('operatore') || h.includes('autista')) return 'operator';
+      return 'admin';
+    }
+
+    const ui = {
+      env: envFromHash(),
+      adminPage: 'dashboard',
+      adminFilter: 'all',
+      adminSearch: '',
+      activeChatId: 'bk-02',
+      clientAccount: 'caregiver', // 'caregiver' | 'paziente' | 'rsa' | 'login'
+      clientTab: 'profiles',
+      regType: 'privato',
+      simplified: false,
+      operatorSpecialty: 'Tutti (Multi-Mansione)',
+      operatorFilter: 'all'
+    };
+
+    window.addEventListener('hashchange', () => {
+      switchEnv(envFromHash(), true);
+    });
+
+    function eur(cents) {
+      return '€ ' + (cents / 100).toFixed(2).replace('.', ',');
+    }
+
+    function getBen(id) {
+      return db.beneficiaries.find(b => b.id === id) || db.beneficiaries[0];
+    }
+
+    function getOp(id) {
+      return db.operators.find(o => o.id === id) || null;
+    }
+
+    function getVeh(id) {
+      return db.vehicles.find(v => v.id === id) || null;
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('global-toast');
+      document.getElementById('global-toast-text').textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(hideToast, 4200);
+    }
+
+    function hideToast() {
+      document.getElementById('global-toast').classList.add('hidden');
+    }
+
+    function closeModal() {
+      const m = document.getElementById('modal-root');
+      m.classList.add('hidden');
+      m.innerHTML = '';
+    }
+
+    function updateHeaderButtons() {
+      const styles = {
+        admin: 'px-3 py-1.5 rounded-xl font-extrabold text-xs transition bg-indigo-600 text-white shadow',
+        client: 'px-3 py-1.5 rounded-xl font-extrabold text-xs transition bg-sky-700 text-white shadow',
+        operator: 'px-3 py-1.5 rounded-xl font-extrabold text-xs transition bg-emerald-700 text-white shadow',
+        idle: 'px-3 py-1.5 rounded-xl font-extrabold text-xs transition bg-slate-800 text-slate-200 hover:bg-slate-700'
+      };
+      document.getElementById('env-admin').className = ui.env === 'admin' ? styles.admin : styles.idle;
+      document.getElementById('env-client').className = ui.env === 'client' ? styles.client : styles.idle;
+      document.getElementById('env-operator').className = ui.env === 'operator' ? styles.operator : styles.idle;
+    }
+
+    function switchEnv(env, skipHash) {
+      ui.env = env;
+      if (!skipHash) {
+        const hashMap = { admin: '#gestionale', client: '#paziente', operator: '#operatore' };
+        history.replaceState(null, '', hashMap[env] || '#gestionale');
+      }
+      updateHeaderButtons();
+      render();
+    }
+
+    function statusBadge(status, kind) {
+      if (status === 'in_attesa') return '<span class="px-2 py-0.5 rounded-full font-extrabold bg-amber-100 text-amber-800 border border-amber-300">⏳ In Attesa Triage</span>';
+      if (status === 'confermata') return '<span class="px-2 py-0.5 rounded-full font-extrabold bg-blue-100 text-blue-800 border border-blue-300">✓ Confermata (Da Assegnare)</span>';
+      if (status === 'autista_assegnato') return '<span class="px-2 py-0.5 rounded-full font-extrabold bg-indigo-100 text-indigo-800 border border-indigo-300">👤 Operatore Assegnato</span>';
+      if (status === 'in_corso') {
+        const lbl = kind === 'domiciliare' ? '🏠 A Domicilio' : kind === 'pratiche' ? '📦 In Consegna' : '🚗 In Viaggio';
+        return `<span class="px-2 py-0.5 rounded-full font-extrabold bg-sky-600 text-white">${lbl}</span>`;
+      }
+      if (status === 'completata') return '<span class="px-2 py-0.5 rounded-full font-extrabold bg-emerald-100 text-emerald-800 border border-emerald-300">🏁 Completata</span>';
+      return '<span class="px-2 py-0.5 rounded-full font-extrabold bg-rose-100 text-rose-800 border border-rose-300">✕ Annullata</span>';
+    }
+
+    // =========================================================================
+    // 1. RENDER ADMIN GESTIONALE (ALL 9 PAGES)
+    // =========================================================================
+    function renderAdmin() {
+      const pendingCount = db.bookings.filter(b => b.status === 'in_attesa').length;
+      const navItems = [
+        { id: 'dashboard', label: '📊 Controllo Operativo' },
+        { id: 'bookings', label: '📋 Triage Prenotazioni', badge: pendingCount || null },
+        { id: 'calendar', label: '📆 Calendario Servizi' },
+        { id: 'beneficiaries', label: '👥 Anagrafica Beneficiari' },
+        { id: 'drivers', label: '🤝 Operatori & Autisti' },
+        { id: 'fleet', label: '🚐 Flotta Veicoli' },
+        { id: 'chat', label: '💬 Desk Chat Clienti' },
+        { id: 'reports', label: '📈 Report & SDI' },
+        { id: 'settings', label: '☎️ Impostazioni & Hotline' }
+      ];
+
+      let contentHtml = '';
+
+      if (ui.adminPage === 'dashboard') {
+        const totalVal = db.bookings.filter(b => b.status !== 'annullata').reduce((s, b) => s + b.amountCents, 0);
+        const activeOps = db.operators.filter(o => o.status === 'In Servizio').length;
+        const waiting = db.bookings.filter(b => ['in_attesa', 'confermata'].includes(b.status));
+
+        contentHtml = `
+          <div class="space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h1 class="text-xl font-black text-slate-900">Controllo Operativo Centrale</h1>
+                <p class="text-slate-600">Panoramica in tempo reale di corse, servizi domiciliari (OSA, badanti, compagnia, babysitter) e presidi</p>
+              </div>
+              <button onclick="openPhoneBookingModal()" class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold shadow-sm">
+                📞 + Nuova Prenotazione Telefonica
+              </button>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+              <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
+                <span class="text-slate-500 font-bold block">Servizi & Turni Oggi</span>
+                <div class="text-2xl font-black text-slate-900 mt-1">${db.bookings.length}</div>
+                <span class="text-emerald-700 font-bold">Corse + Domiciliari + Presidi</span>
+              </div>
+              <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
+                <span class="text-slate-500 font-bold block">Da Smistare in Triage</span>
+                <div class="text-2xl font-black text-amber-600 mt-1">${waiting.length}</div>
+                <button onclick="setAdminPage('bookings')" class="text-indigo-600 font-bold hover:underline">Apri coda Triage →</button>
+              </div>
+              <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
+                <span class="text-slate-500 font-bold block">Valore Cashless Gestito</span>
+                <div class="text-2xl font-black text-emerald-700 mt-1">${eur(totalVal)}</div>
+                <span class="text-slate-500">Wallet • POS • SDI • Convenzioni</span>
+              </div>
+              <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
+                <span class="text-slate-500 font-bold block">Operatori & Autisti Attivi</span>
+                <div class="text-2xl font-black text-sky-700 mt-1">${activeOps} / ${db.operators.length}</div>
+                <span class="text-slate-500">${db.vehicles.filter(v => v.status === 'active').length} veicoli operativi</span>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-3">
+              <div class="flex items-center justify-between">
+                <h2 class="text-sm font-black text-slate-900">⚡ Coda Prioritaria Richieste da Gestire</h2>
+                <button onclick="setAdminPage('bookings')" class="font-bold text-indigo-600 hover:underline">Vedi tutte (${db.bookings.length}) →</button>
+              </div>
+              ${waiting.length === 0 ? `<p class="text-slate-500 py-3">Tutte le richieste sono state confermate e assegnate!</p>` : `
+                <div class="space-y-2">
+                  ${waiting.map(b => {
+                    const ben = getBen(b.benId);
+                    return `
+                      <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 flex flex-wrap items-center justify-between gap-2">
+                        <div class="space-y-0.5">
+                          <div class="flex flex-wrap items-center gap-2">
+                            <span class="font-black text-slate-900">Ore ${b.time} — ${ben.firstName} ${ben.lastName}</span>
+                            <span class="px-2 py-0.5 rounded bg-indigo-100 text-indigo-800 font-bold">${b.subtypeLabel}</span>
+                            ${b.wheelchair ? '<span class="px-2 py-0.5 rounded bg-amber-100 text-amber-800 font-bold">♿ Sedia a rotelle</span>' : ''}
+                            ${statusBadge(b.status, b.kind)}
+                          </div>
+                          <div class="text-slate-600">Richiedente: ${b.requestedBy} • ${b.pickup}</div>
+                        </div>
+                        <div class="flex items-center gap-1.5">
+                          ${b.status === 'in_attesa' ? `
+                            <button onclick="confirmBooking('${b.id}')" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-bold">✓ Conferma</button>
+                          ` : `
+                            <button onclick="openAssignModal('${b.id}')" class="px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white font-bold">👤 Assegna Operatore</button>
+                          `}
+                        </div>
+                      </div>
+                    `;
+                  }).join('')}
+                </div>
+              `}
+            </div>
+          </div>
+        `;
+      } else if (ui.adminPage === 'bookings') {
+        const filtered = db.bookings.filter(b => ui.adminFilter === 'all' ? true : b.status === ui.adminFilter);
+        contentHtml = `
+          <div class="space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h1 class="text-xl font-black text-slate-900">Triage Prenotazioni & Assegnazione Turni</h1>
+                <p class="text-slate-600">Conferma richieste, registra urgenze telefoniche e abbina autisti, mezzi con pedana o operatori domiciliari</p>
+              </div>
+              <button onclick="openPhoneBookingModal()" class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold shadow-sm">
+                📞 + Prenotazione Telefonica
+              </button>
+            </div>
+
+            <div class="flex gap-1.5 overflow-x-auto pb-1">
+              ${[
+                { id: 'all', l: 'Tutte (' + db.bookings.length + ')' },
+                { id: 'in_attesa', l: '⏳ In Attesa' },
+                { id: 'confermata', l: '✓ Da Assegnare' },
+                { id: 'autista_assegnato', l: '👤 Assegnate' },
+                { id: 'in_corso', l: '⚡ In Corso' },
+                { id: 'completata', l: '🏁 Completate' }
+              ].map(f => `
+                <button onclick="ui.adminFilter='${f.id}'; render();" class="px-3 py-1.5 rounded-xl font-bold whitespace-nowrap border ${ui.adminFilter === f.id ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white border-slate-200 text-slate-700'}">
+                  ${f.l}
+                </button>
+              `).join('')}
+            </div>
+
+            <div class="space-y-3">
+              ${filtered.map(b => {
+                const ben = getBen(b.benId);
+                const op = getOp(b.operatorId);
+                const veh = getVeh(b.vehicleId);
+                return `
+                  <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-2.5">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                      <div class="flex flex-wrap items-center gap-2">
+                        <span class="font-mono font-bold px-2 py-0.5 rounded bg-slate-100 border border-slate-200">${b.code}</span>
+                        <span class="font-black text-sm text-slate-900">Ore ${b.time} • ${ben.firstName} ${ben.lastName}</span>
+                        <span class="px-2 py-0.5 rounded-lg bg-indigo-100 text-indigo-800 font-extrabold">${b.subtypeLabel}</span>
+                        ${b.wheelchair ? '<span class="px-2 py-0.5 rounded-lg bg-amber-100 text-amber-800 font-extrabold">♿ Richiede Pedana</span>' : ''}
+                      </div>
+                      ${statusBadge(b.status, b.kind)}
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-2 text-slate-600 bg-slate-50 p-3 rounded-xl border border-slate-200">
+                      <div>
+                        <div><strong class="text-slate-900">${b.kind === 'domiciliare' ? 'Domicilio:' : 'Ritiro (DA):'}</strong> ${b.pickup}</div>
+                        ${b.kind !== 'domiciliare' ? `<div><strong class="text-slate-900">Destinazione (A):</strong> ${b.dropoff}</div>` : ''}
+                        <div><strong class="text-slate-900">Note / Mansione:</strong> ${b.notes}</div>
+                      </div>
+                      <div>
+                        <div><strong class="text-slate-900">Richiedente:</strong> ${b.requestedBy}</div>
+                        <div><strong class="text-slate-900">Importo & Canale:</strong> ${eur(b.amountCents)} (${b.paymentStatus})</div>
+                        <div><strong class="text-slate-900">Assegnato a:</strong> ${op ? op.name + (veh ? ' • ' + veh.model : '') : '<span class="text-amber-700 font-bold">Non ancora assegnato</span>'}</div>
+                      </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center justify-end gap-2">
+                      <button onclick="ui.activeChatId='${b.id}'; setAdminPage('chat');" class="px-3 py-1.5 rounded-xl border border-slate-300 font-bold hover:bg-slate-100">
+                        💬 Apri Chat
+                      </button>
+                      ${b.status === 'in_attesa' ? `
+                        <button onclick="rejectBooking('${b.id}')" class="px-3 py-1.5 rounded-xl bg-rose-100 text-rose-800 font-bold">✕ Rifiuta</button>
+                        <button onclick="confirmBooking('${b.id}')" class="px-3.5 py-1.5 rounded-xl bg-emerald-600 text-white font-extrabold">✓ Conferma Richiesta</button>
+                      ` : ''}
+                      ${['confermata', 'autista_assegnato'].includes(b.status) ? `
+                        <button onclick="openAssignModal('${b.id}')" class="px-3.5 py-1.5 rounded-xl bg-indigo-600 text-white font-extrabold">
+                          👤 ${b.operatorId ? 'Cambia Operatore / Mezzo' : 'Assegna Operatore / Mezzo'}
+                        </button>
+                      ` : ''}
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        `;
+      } else if (ui.adminPage === 'calendar') {
+        const sorted = [...db.bookings].sort((a, b) => a.time.localeCompare(b.time));
+        contentHtml = `
+          <div class="space-y-4">
+            <h1 class="text-xl font-black text-slate-900">📆 Calendario Giornaliero Servizi & Turni</h1>
+            <div class="space-y-2.5">
+              ${sorted.map(b => {
+                const ben = getBen(b.benId);
+                const op = getOp(b.operatorId);
+                return `
+                  <div class="p-3.5 rounded-2xl bg-white border border-slate-200 shadow-sm flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                      <div class="px-3 py-2 rounded-xl bg-indigo-100 text-indigo-800 font-black text-sm">${b.time}</div>
+                      <div>
+                        <div class="font-black text-sm text-slate-900">${b.subtypeLabel} — ${ben.firstName} ${ben.lastName}</div>
+                        <div class="text-slate-600">${b.pickup} ${b.kind !== 'domiciliare' ? '→ ' + b.dropoff : '(Intervento Domiciliare)'}</div>
+                      </div>
+                    </div>
+                    <div class="flex items-center gap-2">
+                      <span class="font-bold text-slate-900">${op ? '👤 ' + op.name : '⚠️ Da assegnare'}</span>
+                      ${statusBadge(b.status, b.kind)}
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        `;
+      } else if (ui.adminPage === 'beneficiaries') {
+        const q = ui.adminSearch.toLowerCase();
+        const list = db.beneficiaries.filter(b =>
+          !q || `${b.firstName} ${b.lastName} ${b.cf} ${b.address}`.toLowerCase().includes(q)
+        );
+        contentHtml = `
+          <div class="space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h1 class="text-xl font-black text-slate-900">👥 Anagrafica Beneficiari, Pazienti Condivisi & RSA</h1>
+                <p class="text-slate-600">Gestione borsellini prepagati in sede (POS/Bonifico), convenzioni comunali/ATS e legami multi-caregiver</p>
+              </div>
+              <input type="text" value="${ui.adminSearch}" oninput="ui.adminSearch=this.value; render();" placeholder="🔍 Cerca nome o Codice Fiscale..." class="px-3 py-2 rounded-xl bg-white border border-slate-300 text-slate-900 font-semibold w-64" />
+            </div>
+
+            <div class="space-y-3">
+              ${list.map(b => `
+                <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-3">
+                  <div class="flex flex-wrap items-start justify-between gap-2">
+                    <div>
+                      <div class="flex flex-wrap items-center gap-1.5">
+                        <span class="text-base font-black text-slate-900">${b.firstName} ${b.lastName}</span>
+                        <span class="font-mono font-bold px-2 py-0.5 rounded bg-slate-100 border border-slate-200">${b.cf}</span>
+                        ${b.links.length > 1 ? '<span class="px-2 py-0.5 rounded-full bg-violet-100 text-violet-800 font-extrabold border border-violet-300">🔗 Paziente Condiviso</span>' : ''}
+                        ${b.links.map(l => `<span class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 font-bold">${l.roleLabel}</span>`).join('')}
+                      </div>
+                      <div class="text-slate-600 mt-1">📍 ${b.address} • Emergenza: ${b.emergencyName} (${b.emergencyPhone})</div>
+                    </div>
+                    <div class="flex items-center gap-2">
+                      <div class="text-right">
+                        <span class="text-slate-500 block font-bold">Saldo Wallet</span>
+                        <span class="text-base font-black text-emerald-700">${eur(b.walletCents)}</span>
+                      </div>
+                      <button onclick="openTopupModal('${b.id}')" class="px-3 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold">
+                        💳 + Ricarica POS/Bonifico
+                      </button>
+                    </div>
+                  </div>
+                  <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-200 text-slate-600">
+                    <div><strong>Note:</strong> ${b.notes}</div>
+                    <div class="font-bold text-sky-700">
+                      ${b.convEnte ? `🏛️ Convenzione ${b.convEnte}: ${b.convLimit - b.convUsed} / ${b.convLimit} corse disponibili` : 'Nessuna convenzione attiva'}
+                    </div>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      } else if (ui.adminPage === 'drivers') {
+        contentHtml = `
+          <div class="space-y-4">
+            <h1 class="text-xl font-black text-slate-900">🤝 Organico Operatori Domiciliari, Autisti & Volontari</h1>
+            <p class="text-slate-600">Personale abilitato per accompagnamento protetto, OSA/OSS, badanti, operatori di compagnia, babysitter e presidi</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+              ${db.operators.map(o => {
+                const v = getVeh(o.vehicleId);
+                return `
+                  <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-2">
+                    <div class="flex items-center justify-between">
+                      <div>
+                        <div class="font-black text-sm text-slate-900">${o.name}</div>
+                        <div class="text-slate-600 font-semibold">${o.role} (${o.type})</div>
+                      </div>
+                      <span class="px-2.5 py-1 rounded-full font-extrabold ${o.status === 'In Servizio' ? 'bg-emerald-100 text-emerald-800' : 'bg-sky-100 text-sky-800'}">${o.status}</span>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5">
+                      ${o.tags.map(t => `<span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200 font-bold">${t}</span>`).join('')}
+                    </div>
+                    <div class="text-slate-600 pt-1 border-t border-slate-200">
+                      ${o.license} • ${v ? '🚐 ' + v.model + ' (' + v.plate + ')' : '🏠 Operatività Domiciliare'}
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        `;
+      } else if (ui.adminPage === 'fleet') {
+        contentHtml = `
+          <div class="space-y-4">
+            <h1 class="text-xl font-black text-slate-900">🚐 Parco Flotta Veicoli & Allestimenti Disabili</h1>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+              ${db.vehicles.map(v => `
+                <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-2.5">
+                  <div class="flex items-center justify-between">
+                    <span class="font-mono font-black px-2.5 py-1 rounded bg-slate-900 text-white">${v.plate}</span>
+                    <span class="px-2 py-0.5 rounded-full font-extrabold ${v.status === 'active' ? 'bg-emerald-100 text-emerald-800' : 'bg-rose-100 text-rose-800'}">
+                      ${v.status === 'active' ? '✓ Attivo' : '🔧 Manutenzione'}
+                    </span>
+                  </div>
+                  <div class="font-black text-sm text-slate-900">${v.model}</div>
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200 font-bold">${v.seats} posti</span>
+                    ${v.ramp ? '<span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 font-bold">♿ Pedana / Rampa OK</span>' : '<span class="px-2 py-0.5 rounded bg-amber-100 text-amber-800 font-bold">No Pedana</span>'}
+                    ${v.stretcher ? '<span class="px-2 py-0.5 rounded bg-sky-100 text-sky-800 font-bold">🛏️ Barella</span>' : ''}
+                  </div>
+                  <div class="flex items-center justify-between pt-2 border-t border-slate-200">
+                    <span class="text-slate-500">Revisione: ${v.expiry}</span>
+                    <button onclick="toggleVehicle('${v.id}')" class="font-bold text-indigo-600 hover:underline">
+                      ${v.status === 'active' ? 'Metti in manutenzione' : 'Riattiva mezzo'}
+                    </button>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      } else if (ui.adminPage === 'chat') {
+        const activeBk = db.bookings.find(b => b.id === ui.activeChatId) || db.bookings[0];
+        const msgs = db.chats[activeBk.id] || [];
+        contentHtml = `
+          <div class="space-y-3">
+            <h1 class="text-xl font-black text-slate-900">💬 Desk Chat Centrale Operativa</h1>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+              <div class="space-y-1.5">
+                ${db.bookings.map(b => {
+                  const ben = getBen(b.benId);
+                  const active = b.id === activeBk.id;
+                  return `
+                    <button onclick="ui.activeChatId='${b.id}'; render();" class="w-full p-3 rounded-xl border text-left transition ${active ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white border-slate-200'}">
+                      <div class="font-black">${b.code} • ${ben.firstName} ${ben.lastName}</div>
+                      <div class="${active ? 'text-indigo-100' : 'text-slate-500'} truncate">${b.subtypeLabel}</div>
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+              <div class="md:col-span-2 p-4 rounded-2xl bg-white border border-slate-200 shadow-sm flex flex-col justify-between space-y-3">
+                <div>
+                  <div class="pb-2 border-b border-slate-200 font-black text-sm">
+                    Conversazione ${activeBk.code} (${activeBk.subtypeLabel})
+                  </div>
+                  <div class="py-3 space-y-2">
+                    ${msgs.length === 0 ? '<p class="text-slate-500">Nessun messaggio ancora presente.</p>' : msgs.map(m => `
+                      <div class="p-2.5 rounded-xl ${m.role === 'admin' ? 'bg-indigo-50 border border-indigo-200 ml-8' : 'bg-slate-50 border border-slate-200 mr-8'}">
+                        <div class="font-extrabold flex justify-between"><span>${m.sender}</span><span class="text-slate-500">${m.time}</span></div>
+                        <div class="mt-0.5">${m.text}</div>
+                      </div>
+                    `).join('')}
+                  </div>
+                </div>
+                <div class="flex gap-2">
+                  <input id="admin-chat-input" type="text" placeholder="Scrivi come Segreteria Operativa..." class="flex-1 px-3 py-2 rounded-xl bg-slate-50 border border-slate-300 text-slate-900" />
+                  <button onclick="sendChat('${activeBk.id}', 'Chiara (Segreteria)', 'admin', 'admin-chat-input')" class="px-4 py-2 rounded-xl bg-indigo-600 text-white font-extrabold">Invia</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      } else if (ui.adminPage === 'reports') {
+        const corsaCount = db.bookings.filter(b => b.kind === 'corsa').length;
+        const domCount = db.bookings.filter(b => b.kind === 'domiciliare').length;
+        const pratCount = db.bookings.filter(b => b.kind === 'pratiche').length;
+        contentHtml = `
+          <div class="space-y-4">
+            <h1 class="text-xl font-black text-slate-900">📈 Reportistica Cashless & Fatturazione Elettronica SDI</h1>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
+                <span class="text-slate-500 font-bold">🚗 Accompagnamenti Sanitari</span>
+                <div class="text-2xl font-black mt-1">${corsaCount} servizi</div>
+              </div>
+              <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
+                <span class="text-slate-500 font-bold">🏠 Turni Domiciliari (OSA / Badanti / Compagnia / Babysitter)</span>
+                <div class="text-2xl font-black text-emerald-700 mt-1">${domCount} turni</div>
+              </div>
+              <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
+                <span class="text-slate-500 font-bold">📋 Disbrigo Pratiche & Presidi</span>
+                <div class="text-2xl font-black text-indigo-600 mt-1">${pratCount} consegne</div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-2">
+              <h2 class="font-black text-sm">🏢 Riepilogo Fatturazione Strutture RSA & Enti Convenzionati</h2>
+              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 flex flex-wrap justify-between gap-2">
+                <div>
+                  <div class="font-bold">RSA Residenza Villa Serena</div>
+                  <div class="text-slate-600">P.IVA: 08976543211 • Codice SDI: M5UXCR1 • Ospite condivisa: Maria Brambilla</div>
+                </div>
+                <span class="px-3 py-1 rounded-xl bg-emerald-100 text-emerald-800 font-extrabold self-center">Tracciato XML SDI Pronto</span>
+              </div>
+              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 flex flex-wrap justify-between gap-2">
+                <div>
+                  <div class="font-bold">Comune di Rozzano & ASL Milano Sud</div>
+                  <div class="text-slate-600">Rendiconto mensile plafond corse convenzionate</div>
+                </div>
+                <span class="px-3 py-1 rounded-xl bg-sky-100 text-sky-800 font-extrabold self-center">3 prestazioni erogate</span>
+              </div>
+            </div>
+          </div>
+        `;
+      } else if (ui.adminPage === 'settings') {
+        contentHtml = `
+          <div class="space-y-4 max-w-xl">
+            <h1 class="text-xl font-black text-slate-900">☎️ Impostazioni Centrale & Numero Hotline SOS</h1>
+            <p class="text-slate-600">Modificando qui il recapito telefonico, il pulsante SOS si aggiorna istantaneamente sia nell'Area Paziente/Caregiver sia nella Pagina Operatore.</p>
+            <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-3">
+              <div>
+                <label class="font-bold block mb-1">Ragione Sociale Cooperativa</label>
+                <input id="cfg-name" type="text" value="${db.coopName}" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-300 font-semibold" />
+              </div>
+              <div>
+                <label class="font-bold block mb-1">Telefono Centrale Operativa (Hotline 1-Tap)</label>
+                <input id="cfg-phone" type="text" value="${db.hotline}" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-300 font-mono font-bold" />
+              </div>
+              <button onclick="saveHotline()" class="px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold">
+                Salva e Propaga su Tutte le App
+              </button>
+            </div>
+          </div>
+        `;
+      }
+
+      return `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+          <aside class="lg:col-span-3 p-3 rounded-2xl bg-slate-900 text-slate-200 space-y-1 self-start shadow-lg">
+            <div class="px-3 py-2 border-b border-slate-800 mb-2">
+              <div class="font-black text-sm text-white">Pannello Segreteria</div>
+              <div class="text-slate-400">Admin: Chiara Segreteria</div>
+            </div>
+            <div class="flex lg:flex-col gap-1 overflow-x-auto pb-1 lg:pb-0">
+              ${navItems.map(item => `
+                <button onclick="setAdminPage('${item.id}')" class="w-full px-3 py-2 rounded-xl text-left font-bold flex items-center justify-between gap-2 whitespace-nowrap transition ${ui.adminPage === item.id ? 'bg-indigo-600 text-white shadow' : 'text-slate-300 hover:bg-slate-800'}">
+                  <span>${item.label}</span>
+                  ${item.badge ? `<span class="px-2 py-0.5 rounded-full bg-amber-400 text-slate-950 font-black">${item.badge}</span>` : ''}
+                </button>
+              `).join('')}
+            </div>
+          </aside>
+
+          <section class="lg:col-span-9 min-w-0">
+            ${contentHtml}
+          </section>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 2. RENDER CLIENT / CAREGIVER / PAZIENTE AUTONOMO / RSA APP
+    // =========================================================================
+    function renderClient() {
+      if (ui.clientAccount === 'login') {
+        return `
+          <div class="max-w-lg mx-auto space-y-3">
+            <div class="p-2.5 rounded-2xl bg-white border border-slate-200 flex flex-wrap items-center justify-between gap-1.5">
+              <div class="flex flex-wrap gap-1">
+                <button onclick="ui.clientAccount='caregiver'; render();" class="px-2.5 py-1 rounded-lg font-bold bg-slate-100">👩 Caregiver</button>
+                <button onclick="ui.clientAccount='paziente'; render();" class="px-2.5 py-1 rounded-lg font-bold bg-slate-100">🙋 Paziente</button>
+                <button onclick="ui.clientAccount='rsa'; render();" class="px-2.5 py-1 rounded-lg font-bold bg-slate-100">🏢 RSA</button>
+                <button onclick="ui.clientAccount='login'; render();" class="px-2.5 py-1 rounded-lg font-bold bg-rose-600 text-white">🔐 Login / Reg.</button>
+              </div>
+            </div>
+            <div class="p-6 rounded-3xl bg-white border border-slate-200 shadow-xl space-y-4">
+              <div class="text-center">
+                <h2 class="text-xl font-black text-slate-900">Accesso & Registrazione Duale</h2>
+                <p class="text-slate-600">Supporta Codice Fiscale + SMS OTP (anziani/privati) e Partita IVA + SDI (Strutture RSA)</p>
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <button onclick="ui.regType='privato'; render();" class="p-3 rounded-xl border-2 font-extrabold text-left ${ui.regType === 'privato' ? 'border-sky-800 bg-sky-50 text-sky-950' : 'border-slate-200'}">
+                  👤 Privato / Famiglia<span class="block font-normal text-slate-500">Paziente Autonomo o Caregiver (CF)</span>
+                </button>
+                <button onclick="ui.regType='struttura'; render();" class="p-3 rounded-xl border-2 font-extrabold text-left ${ui.regType === 'struttura' ? 'border-amber-600 bg-amber-50 text-amber-950' : 'border-slate-200'}">
+                  🏢 Struttura / RSA<span class="block font-normal text-slate-500">Casa di riposo con P.IVA e SDI</span>
+                </button>
+              </div>
+              ${ui.regType === 'struttura' ? `
+                <div class="space-y-2 p-3 rounded-2xl bg-amber-50 border border-amber-200">
+                  <input type="text" value="RSA Residenza Villa Serena" placeholder="Ragione Sociale" class="w-full px-3 py-2 rounded-xl bg-white border border-slate-300 font-bold" />
+                  <div class="grid grid-cols-2 gap-2">
+                    <input type="text" value="08976543211" placeholder="Partita IVA" class="w-full px-3 py-2 rounded-xl bg-white border border-slate-300 font-mono font-bold" />
+                    <input type="text" value="M5UXCR1" placeholder="Codice SDI" class="w-full px-3 py-2 rounded-xl bg-white border border-slate-300 font-mono font-bold" />
+                  </div>
+                </div>
+              ` : `
+                <div class="space-y-2 p-3 rounded-2xl bg-sky-50 border border-sky-200">
+                  <input type="text" value="VRDPTR50B12F205S" placeholder="Codice Fiscale (16 caratteri)" class="w-full px-3 py-2 rounded-xl bg-white border border-slate-300 font-mono font-bold uppercase" />
+                </div>
+              `}
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 pt-1">
+                <button onclick="ui.clientAccount='caregiver'; render();" class="py-2.5 rounded-xl bg-sky-800 text-white font-extrabold">Entra Caregiver</button>
+                <button onclick="ui.clientAccount='paziente'; render();" class="py-2.5 rounded-xl bg-sky-700 text-white font-extrabold">Entra Paziente</button>
+                <button onclick="ui.clientAccount='rsa'; render();" class="py-2.5 rounded-xl bg-amber-600 text-white font-extrabold">Entra RSA</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      const acctMeta = {
+        caregiver: { name: 'Francesca Brambilla', badge: 'Account Privato • Familiare', id: 'CF: BRMFNC75A41F205I' },
+        paziente: { name: 'Pietro Verdi', badge: '🙋 Paziente Autonomo (Gestione Diretta)', id: 'CF: VRDPTR50B12F205S' },
+        rsa: { name: 'RSA Residenza Villa Serena', badge: '🏢 Struttura Comunitaria • Fatturazione SDI', id: 'P.IVA: 08976543211' }
+      }[ui.clientAccount];
+
+      const myProfiles = db.beneficiaries.filter(b => b.links.some(l => l.account === ui.clientAccount));
+      let body = '';
+
+      if (ui.clientTab === 'home') {
+        body = `
+          <div class="space-y-4">
+            <div class="p-5 rounded-3xl bg-sky-900 text-white space-y-2">
+              <div class="font-bold text-sky-200 uppercase">${ui.simplified ? 'MODALITÀ SEMPLIFICATA AAA ATTIVA' : 'BENVENUTO/A'}</div>
+              <h2 class="${ui.simplified ? 'text-2xl' : 'text-xl'} font-black">Ciao, ${acctMeta.name}!</h2>
+              <p class="text-sky-100">Prenota accompagnamenti protetti, consegna farmaci/presidi o assistenza domiciliare (OSA, badante, compagnia, babysitter).</p>
+              <button onclick="openBookServiceModal('${myProfiles[0]?.id || 'ben-01'}')" class="mt-2 w-full py-3 rounded-2xl bg-amber-400 text-slate-950 font-black text-sm shadow">
+                ✨ Prenota Servizio Subito
+              </button>
+            </div>
+
+            <div class="p-3.5 rounded-2xl bg-red-50 border border-red-200 flex items-center justify-between">
+              <div>
+                <span class="font-extrabold text-red-700 block uppercase">Centrale Operativa / Emergenza 1-Tap</span>
+                <span class="font-bold text-slate-900">${db.coopName}: ${db.hotline}</span>
+              </div>
+              <a href="tel:${db.hotline.replace(/\s+/g, '')}" class="px-3.5 py-2 rounded-xl bg-red-600 text-white font-black">📞 Chiama Ora</a>
+            </div>
+          </div>
+        `;
+      } else if (ui.clientTab === 'profiles') {
+        body = `
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <h2 class="text-lg font-black text-slate-900">${ui.clientAccount === 'paziente' ? 'La Mia Scheda & Assistenza' : 'Caregiver & Pazienti'}</h2>
+                <p class="text-slate-600">${ui.clientAccount === 'paziente' ? 'Gestisci in autonomia la tua scheda, il borsellino e i servizi' : 'Schede assistiti e pazienti condivisi senza duplicazioni'}</p>
+              </div>
+              <button onclick="openLinkCfModal()" class="px-3 py-2 rounded-xl bg-sky-800 text-white font-extrabold shrink-0">+ Nuovo / CF</button>
+            </div>
+
+            ${myProfiles.map(p => {
+              const myRole = p.links.find(l => l.account === ui.clientAccount)?.roleLabel || '👨‍👩‍👧 Familiare';
+              return `
+                <div class="p-4 rounded-3xl bg-slate-50 ${ui.simplified ? 'border-4 border-sky-800' : 'border-2 border-sky-700/60'} space-y-3">
+                  <div class="flex items-start justify-between gap-2">
+                    <div>
+                      <div class="flex flex-wrap items-center gap-1.5">
+                        <span class="text-base font-black text-slate-900">${p.firstName} ${p.lastName}</span>
+                        ${p.links.length > 1 ? '<span class="px-2 py-0.5 rounded-full bg-violet-100 text-violet-800 font-extrabold border border-violet-300">🔗 Paziente Condiviso</span>' : ''}
+                        <span class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 font-bold">${myRole}</span>
+                      </div>
+                      <div class="text-slate-600 mt-0.5">CF: <strong class="font-mono text-slate-900">${p.cf}</strong> • 📍 ${p.address}</div>
+                    </div>
+                  </div>
+
+                  <div class="flex flex-wrap gap-1.5">
+                    ${p.wheelchair ? '<span class="px-2 py-0.5 rounded-lg bg-amber-100 text-amber-800 font-bold">♿ Sedia a rotelle (Rampa)</span>' : ''}
+                    ${p.walker ? '<span class="px-2 py-0.5 rounded-lg bg-emerald-100 text-emerald-800 font-bold">🦯 Deambulatore</span>' : ''}
+                    ${p.companion ? '<span class="px-2 py-0.5 rounded-lg bg-indigo-100 text-indigo-800 font-bold">🤝 Accompagnatore</span>' : ''}
+                  </div>
+
+                  <div class="grid grid-cols-2 gap-2">
+                    <div class="p-3 rounded-2xl bg-white border border-slate-200 flex items-center justify-between">
+                      <div>
+                        <span class="text-slate-500 font-bold block">Portafoglio</span>
+                        <span class="text-sm font-black text-emerald-700">${eur(p.walletCents)}</span>
+                      </div>
+                      <button onclick="openTopupModal('${p.id}')" class="px-2.5 py-1 rounded-lg bg-emerald-100 text-emerald-800 font-extrabold">+ Ricarica</button>
+                    </div>
+                    <div class="p-3 rounded-2xl bg-white border border-slate-200">
+                      <span class="text-slate-500 font-bold block">Convenzione</span>
+                      <span class="font-extrabold text-sky-700">${p.convEnte ? `${p.convEnte} (${p.convLimit - p.convUsed} rimaste)` : 'Tariffa ordinaria'}</span>
+                    </div>
+                  </div>
+
+                  <div class="p-2.5 rounded-2xl bg-red-50 border border-red-200 flex items-center justify-between">
+                    <div>
+                      <span class="font-extrabold text-red-700 uppercase block">Referente Emergenza</span>
+                      <span class="font-bold text-slate-900">${p.emergencyName}: ${p.emergencyPhone}</span>
+                    </div>
+                    <a href="tel:${p.emergencyPhone.replace(/\s+/g, '')}" class="px-3 py-1.5 rounded-xl bg-red-600 text-white font-black">📞 SOS</a>
+                  </div>
+
+                  <button onclick="openBookServiceModal('${p.id}')" class="w-full py-3 rounded-2xl bg-sky-800 hover:bg-sky-900 text-white font-black text-sm shadow">
+                    ✨ Prenota Servizio Subito
+                  </button>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        `;
+      } else if (ui.clientTab === 'bookings') {
+        const myIds = myProfiles.map(p => p.id);
+        const myBks = db.bookings.filter(b => myIds.includes(b.benId));
+        body = `
+          <div class="space-y-3">
+            <h2 class="text-lg font-black text-slate-900">📅 I Miei Servizi & Stato in Tempo Reale</h2>
+            ${myBks.map(b => {
+              const ben = getBen(b.benId);
+              const op = getOp(b.operatorId);
+              return `
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span class="font-black text-sm text-slate-900">${b.subtypeLabel} — ${ben.firstName}</span>
+                    ${statusBadge(b.status, b.kind)}
+                  </div>
+                  <div class="text-slate-600">Ore ${b.time} • ${b.pickup}</div>
+                  <div class="text-slate-600">Operatore: <strong class="text-slate-900">${op ? op.name : 'In assegnazione dalla segreteria'}</strong> • ${eur(b.amountCents)}</div>
+                  <button onclick="ui.activeChatId='${b.id}'; ui.clientTab='chat'; render();" class="px-3 py-1.5 rounded-xl bg-sky-100 text-sky-800 font-extrabold">💬 Parla con Operatore / Segreteria</button>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        `;
+      } else if (ui.clientTab === 'chat') {
+        const bk = db.bookings.find(b => b.id === ui.activeChatId) || db.bookings[0];
+        const msgs = db.chats[bk.id] || [];
+        body = `
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <h2 class="text-base font-black text-slate-900">💬 Chat Servizio ${bk.code}</h2>
+              <button onclick="ui.clientTab='bookings'; render();" class="font-bold text-sky-700">← Indietro</button>
+            </div>
+            <div class="space-y-2 py-2">
+              ${msgs.map(m => `
+                <div class="p-2.5 rounded-xl ${m.role === 'client' ? 'bg-sky-50 border border-sky-200 ml-8' : 'bg-slate-50 border border-slate-200 mr-8'}">
+                  <div class="font-extrabold flex justify-between"><span>${m.sender}</span><span>${m.time}</span></div>
+                  <div>${m.text}</div>
+                </div>
+              `).join('')}
+            </div>
+            <div class="flex gap-2">
+              <input id="client-chat-input" type="text" placeholder="Scrivi messaggio..." class="flex-1 px-3 py-2 rounded-xl bg-slate-50 border border-slate-300" />
+              <button onclick="sendChat('${bk.id}', '${acctMeta.name}', 'client', 'client-chat-input')" class="px-4 py-2 rounded-xl bg-sky-800 text-white font-extrabold">Invia</button>
+            </div>
+          </div>
+        `;
+      }
+
+      return `
+        <div class="max-w-lg mx-auto space-y-3">
+          <div class="p-2.5 rounded-2xl bg-white border border-slate-200 shadow-sm flex flex-wrap items-center justify-between gap-1.5">
+            <div class="flex flex-wrap gap-1">
+              <button onclick="ui.clientAccount='caregiver'; render();" class="px-2.5 py-1 rounded-lg font-bold ${ui.clientAccount === 'caregiver' ? 'bg-sky-800 text-white' : 'bg-slate-100 text-slate-700'}">👩 Caregiver</button>
+              <button onclick="ui.clientAccount='paziente'; render();" class="px-2.5 py-1 rounded-lg font-bold ${ui.clientAccount === 'paziente' ? 'bg-sky-800 text-white' : 'bg-slate-100 text-slate-700'}">🙋 Paziente</button>
+              <button onclick="ui.clientAccount='rsa'; render();" class="px-2.5 py-1 rounded-lg font-bold ${ui.clientAccount === 'rsa' ? 'bg-amber-600 text-white' : 'bg-slate-100 text-slate-700'}">🏢 RSA</button>
+              <button onclick="ui.clientAccount='login'; render();" class="px-2.5 py-1 rounded-lg font-bold bg-slate-100 text-slate-700">🔐 Login</button>
+            </div>
+            <button onclick="ui.simplified=!ui.simplified; render();" class="px-2.5 py-1 rounded-lg font-extrabold ${ui.simplified ? 'bg-amber-400 text-slate-950' : 'bg-slate-100 border border-slate-300'}">
+              👁️ ${ui.simplified ? 'AAA Attiva' : 'Standard'}
+            </button>
+          </div>
+
+          <div class="rounded-3xl bg-white border border-slate-200 shadow-xl overflow-hidden">
+            <div class="px-5 py-3.5 bg-sky-900 text-white flex items-center justify-between">
+              <div>
+                <div class="text-sky-200 font-bold">${acctMeta.badge}</div>
+                <div class="text-base font-black">${acctMeta.name}</div>
+              </div>
+              <span class="px-2 py-0.5 rounded bg-white/15 font-mono font-bold">${acctMeta.id}</span>
+            </div>
+
+            <div class="p-4">${body}</div>
+
+            <nav class="grid grid-cols-4 border-t border-slate-200 bg-slate-50 py-2 text-center font-bold">
+              <button onclick="ui.clientTab='home'; render();" class="py-1 ${ui.clientTab === 'home' ? 'text-sky-700 font-black' : 'text-slate-500'}">🏠<span class="block">Home</span></button>
+              <button onclick="ui.clientTab='bookings'; render();" class="py-1 ${ui.clientTab === 'bookings' ? 'text-sky-700 font-black' : 'text-slate-500'}">📅<span class="block">Servizi</span></button>
+              <button onclick="ui.clientTab='profiles'; render();" class="py-1 ${ui.clientTab === 'profiles' ? 'text-sky-700 font-black' : 'text-slate-500'}">👥<span class="block">${ui.clientAccount === 'paziente' ? 'Mia Scheda' : 'Profili'}</span></button>
+              <button onclick="ui.clientTab='chat'; render();" class="py-1 ${ui.clientTab === 'chat' ? 'text-sky-700 font-black' : 'text-slate-500'}">💬<span class="block">Chat</span></button>
+            </nav>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 3. RENDER OPERATOR / DRIVER / DOMICILIARY ("I MIEI SERVIZI")
+    // =========================================================================
+    function renderOperator() {
+      const assigned = db.bookings.filter(b =>
+        ['autista_assegnato', 'in_corso', 'completata'].includes(b.status) &&
+        (ui.operatorFilter === 'all' || b.kind === ui.operatorFilter)
+      );
+      const todoCount = db.bookings.filter(b => ['autista_assegnato', 'in_corso'].includes(b.status)).length;
+      const doneCount = db.bookings.filter(b => b.status === 'completata').length;
+
+      return `
+        <div class="max-w-lg mx-auto space-y-4">
+          <div class="p-5 rounded-3xl bg-slate-900 text-white space-y-3 shadow-xl">
+            <div class="flex items-center justify-between">
+              <div>
+                <span class="px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 font-extrabold uppercase">Operatore in Turno</span>
+                <h1 class="text-lg font-black mt-1">Cruscotto "I Miei Servizi"</h1>
+              </div>
+              <a href="tel:${db.hotline.replace(/\s+/g, '')}" class="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 font-bold">☎️ Centrale</a>
+            </div>
+
+            <div>
+              <span class="text-sky-300 font-bold block mb-1">Qualifica / Mansione Operativa:</span>
+              <div class="flex gap-1.5 overflow-x-auto pb-1">
+                ${['Tutti (Multi-Mansione)', '🚐 Autista', '🏡 Domiciliare', '🩺 OSA / OSS', '🏠 Badante', '🤝 Op. Compagnia', '🧸 Babysitter', '📋 Presidi'].map(sp => `
+                  <button onclick="ui.operatorSpecialty='${sp}'; render();" class="px-2.5 py-1 rounded-lg font-bold whitespace-nowrap ${ui.operatorSpecialty === sp ? 'bg-emerald-600 text-white' : 'bg-white/10 text-slate-300'}">
+                    ${sp}
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2 pt-2 border-t border-white/10 text-center">
+              <div class="p-2 rounded-xl bg-white/5">
+                <div class="text-xl font-black text-amber-400">${todoCount}</div>
+                <div class="text-slate-300">Servizi da Svolgere</div>
+              </div>
+              <div class="p-2 rounded-xl bg-white/5">
+                <div class="text-xl font-black text-emerald-400">${doneCount}</div>
+                <div class="text-slate-300">Completati</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex gap-1.5 overflow-x-auto pb-1">
+            ${[
+              { id: 'all', l: 'Tutti i Servizi' },
+              { id: 'corsa', l: '🚗 Corse' },
+              { id: 'domiciliare', l: '🏠 Domiciliari (OSA / Badante / Compagnia / Babysitter)' },
+              { id: 'pratiche', l: '📋 Pratiche & Presidi' }
+            ].map(t => `
+              <button onclick="ui.operatorFilter='${t.id}'; render();" class="px-3 py-1.5 rounded-xl font-extrabold whitespace-nowrap border ${ui.operatorFilter === t.id ? 'bg-emerald-700 text-white border-emerald-700' : 'bg-white border-slate-200 text-slate-700'}">
+                ${t.l}
+              </button>
+            `).join('')}
+          </div>
+
+          <div class="space-y-3">
+            ${assigned.map(b => {
+              const ben = getBen(b.benId);
+              const op = getOp(b.operatorId);
+              const isDom = b.kind === 'domiciliare';
+              const isPrat = b.kind === 'pratiche';
+              return `
+                <div class="p-4 rounded-3xl bg-white border ${b.status === 'in_corso' ? 'border-2 border-sky-600' : 'border-slate-200'} space-y-3 shadow-sm">
+                  <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-slate-200">
+                    <div class="flex flex-wrap items-center gap-1.5">
+                      <span class="text-base font-black text-slate-900">Ore ${b.time}</span>
+                      <span class="px-2 py-0.5 rounded-lg bg-emerald-100 text-emerald-800 font-extrabold">${b.subtypeLabel}</span>
+                    </div>
+                    ${statusBadge(b.status, b.kind)}
+                  </div>
+
+                  <div class="flex items-center justify-between">
+                    <div>
+                      <div class="font-black text-sm text-slate-900">👤 ${ben.firstName} ${ben.lastName}</div>
+                      <div class="text-slate-600">Operatore: ${op ? op.name : 'In turno'}</div>
+                    </div>
+                    <a href="tel:${ben.emergencyPhone.replace(/\s+/g, '')}" class="px-3 py-1.5 rounded-xl bg-emerald-100 text-emerald-800 font-bold">📞 Chiama</a>
+                  </div>
+
+                  ${isDom ? `
+                    <div class="p-3 rounded-2xl bg-emerald-50 border border-emerald-200 space-y-1">
+                      <span class="font-extrabold text-emerald-800 uppercase block">🏠 Domicilio dell'Intervento</span>
+                      <div class="font-bold text-slate-900">${b.pickup}</div>
+                      <div class="text-slate-700"><strong>Mansione:</strong> ${b.notes}</div>
+                    </div>
+                  ` : `
+                    <div class="p-3 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5">
+                      <div><strong class="text-emerald-700">DA:</strong> ${b.pickup}</div>
+                      <div><strong class="text-rose-700">A:</strong> ${b.dropoff}</div>
+                      <div class="text-slate-600">${b.notes}</div>
+                    </div>
+                  `}
+
+                  ${b.status !== 'completata' ? `
+                    <div class="space-y-2">
+                      ${b.status === 'autista_assegnato' ? `
+                        <button onclick="operatorStart('${b.id}')" class="w-full py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-black text-sm shadow">
+                          ${isDom ? '🏠 Inizia Servizio Domiciliare (Check-in GPS)' : isPrat ? '📦 Inizia Ritiro / Consegna Presidi (Check-in GPS)' : '🚗 Inizia Viaggio verso il Ritiro (Check-in GPS)'}
+                        </button>
+                      ` : `
+                        <button onclick="operatorComplete('${b.id}')" class="w-full py-3 rounded-2xl bg-sky-700 hover:bg-sky-800 text-white font-black text-sm shadow">
+                          ${isDom ? '✅ Concludi Turno Domiciliare & Verifica Incasso' : isPrat ? '✅ Conferma Consegna Presidi' : '🏁 Destinazione Raggiunta (Completa Corsa)'}
+                        </button>
+                      `}
+
+                      <div class="grid grid-cols-2 gap-1.5 pt-1">
+                        <button onclick="quickOperatorMsg('${b.id}', '${isDom ? '🏠 Sono arrivato al domicilio' : '🚗 Sono arrivato sotto casa'}')" class="p-2 rounded-xl bg-slate-50 border border-slate-200 font-semibold text-left">
+                          ${isDom ? '🏠 Arrivato a domicilio' : '🚗 Sono sotto casa'}
+                        </button>
+                        <button onclick="quickOperatorMsg('${b.id}', '${isDom ? '✅ Turno assistenziale iniziato regolarmente' : '👍 Passeggero a bordo, partiti'}')" class="p-2 rounded-xl bg-slate-50 border border-slate-200 font-semibold text-left">
+                          ${isDom ? '✅ Turno iniziato' : '👍 A bordo / In corso'}
+                        </button>
+                      </div>
+                    </div>
+                  ` : ''}
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // ACTIONS & MODALS
+    // =========================================================================
+    function setAdminPage(p) {
+      ui.adminPage = p;
+      render();
+    }
+
+    function confirmBooking(id) {
+      const b = db.bookings.find(x => x.id === id);
+      b.status = 'confermata';
+      saveDb();
+      render();
+      showToast('Richiesta ' + b.code + ' confermata! Ora puoi assegnare l’operatore o il mezzo.');
+    }
+
+    function rejectBooking(id) {
+      const b = db.bookings.find(x => x.id === id);
+      b.status = 'annullata';
+      saveDb();
+      render();
+      showToast('Richiesta ' + b.code + ' annullata.');
+    }
+
+    function openAssignModal(bkId) {
+      const b = db.bookings.find(x => x.id === bkId);
+      const ben = getBen(b.benId);
+      const m = document.getElementById('modal-root');
+      m.classList.remove('hidden');
+      m.innerHTML = `
+        <div class="bg-white border border-slate-200 rounded-3xl w-full max-w-md p-6 shadow-2xl space-y-4">
+          <div class="flex justify-between items-start border-b border-slate-200 pb-2">
+            <div>
+              <h3 class="text-base font-black">Assegna Operatore / Mezzo</h3>
+              <p class="text-slate-600">${b.code} • ${b.subtypeLabel} per ${ben.firstName} ${ben.lastName}</p>
+            </div>
+            <button onclick="closeModal()" class="font-black">✕</button>
+          </div>
+
+          ${b.wheelchair && b.kind === 'corsa' ? `
+            <div class="p-3 rounded-xl bg-amber-50 border border-amber-300 text-amber-900 font-bold">
+              ♿ Attenzione: il paziente necessita di Sedia a Rotelle. I veicoli privi di pedana vengono bloccati automaticamente.
+            </div>
+          ` : ''}
+
+          <div>
+            <label class="font-bold block mb-1">Seleziona Operatore / Autista *</label>
+            <select id="asg-op" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-300 font-bold">
+              ${db.operators.map(o => `<option value="${o.id}" ${b.operatorId === o.id ? 'selected' : ''}>${o.name} — ${o.role}</option>`).join('')}
+            </select>
+          </div>
+
+          ${b.kind !== 'domiciliare' ? `
+            <div>
+              <label class="font-bold block mb-1">Seleziona Veicolo *</label>
+              <select id="asg-veh" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-300 font-bold">
+                ${db.vehicles.map(v => {
+                  const incompatible = b.wheelchair && !v.ramp;
+                  return `<option value="${v.id}" ${incompatible ? 'disabled' : ''}>${v.model} (${v.plate}) ${v.ramp ? '♿ Pedana OK' : '❌ No Pedana'}</option>`;
+                }).join('')}
+              </select>
+            </div>
+          ` : ''}
+
+          <button onclick="saveAssignment('${b.id}')" class="w-full py-2.5 rounded-xl bg-indigo-600 text-white font-extrabold">
+            Conferma Assegnazione Turno
+          </button>
+        </div>
+      `;
+    }
+
+    function saveAssignment(bkId) {
+      const b = db.bookings.find(x => x.id === bkId);
+      b.operatorId = document.getElementById('asg-op').value;
+      const vehEl = document.getElementById('asg-veh');
+      b.vehicleId = vehEl ? vehEl.value : null;
+      b.status = 'autista_assegnato';
+      saveDb();
+      closeModal();
+      render();
+      showToast('Incarico ' + b.code + ' assegnato! Ora è visibile nella Pagina Operatore ("I Miei Servizi").');
+    }
+
+    function openPhoneBookingModal() {
+      const m = document.getElementById('modal-root');
+      m.classList.remove('hidden');
+      m.innerHTML = `
+        <div class="bg-white border border-slate-200 rounded-3xl w-full max-w-md p-6 shadow-2xl space-y-3">
+          <div class="flex justify-between items-center border-b border-slate-200 pb-2">
+            <h3 class="text-base font-black">📞 Nuova Prenotazione Telefonica</h3>
+            <button onclick="closeModal()" class="font-black">✕</button>
+          </div>
+          <div>
+            <label class="font-bold block mb-1">Assistito *</label>
+            <select id="ph-ben" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-300 font-bold">
+              ${db.beneficiaries.map(b => `<option value="${b.id}">${b.firstName} ${b.lastName} (Wallet: ${eur(b.walletCents)})</option>`).join('')}
+            </select>
+          </div>
+          <div>
+            <label class="font-bold block mb-1">Tipo di Servizio *</label>
+            <select id="ph-type" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-300 font-bold">
+              <option value="corsa|🚗 Accompagnami">🚗 Accompagnami (Visita / Terapia)</option>
+              <option value="pratiche|📋 Disbrigo Pratiche & Presidi">📋 Disbrigo Pratiche & Presidi</option>
+              <option value="domiciliare|🏡 Servizio Domiciliare">🏡 Servizio Domiciliare Generico</option>
+              <option value="domiciliare|🩺 Operatore OSA / OSS">🩺 Operatore OSA / OSS</option>
+              <option value="domiciliare|🏠 Badante">🏠 Badante / Assistente Familiare</option>
+              <option value="domiciliare|🤝 Operatore di Compagnia">🤝 Operatore di Compagnia</option>
+              <option value="domiciliare|🧸 Babysitter">🧸 Babysitter</option>
+            </select>
+          </div>
+          <div>
+            <label class="font-bold block mb-1">Indirizzo / Destinazione o Mansione *</label>
+            <input id="ph-notes" type="text" value="Richiesta telefonica urgente" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-300" />
+          </div>
+          <div>
+            <label class="font-bold block mb-1">Copertura Cashless (No Contanti) *</label>
+            <select id="ph-pay" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-300 font-bold">
+              <option value="Addebito Wallet Prepagato">💳 Scala da Wallet Prepagato</option>
+              <option value="Convenzione Ente">🏛️ Plafond Convenzione</option>
+              <option value="POS Mobile Operatore">📱 Pagamento POS all'Operatore</option>
+            </select>
+          </div>
+          <button onclick="savePhoneBooking()" class="w-full py-2.5 rounded-xl bg-indigo-600 text-white font-extrabold">
+            Registra e Conferma Servizio
+          </button>
+        </div>
+      `;
+    }
+
+    function savePhoneBooking() {
+      const benId = document.getElementById('ph-ben').value;
+      const [kind, subtypeLabel] = document.getElementById('ph-type').value.split('|');
+      const notes = document.getElementById('ph-notes').value;
+      const pay = document.getElementById('ph-pay').value;
+      const ben = getBen(benId);
+      db.bookings.unshift({
+        id: 'bk-' + (db.bookings.length + 10),
+        code: 'TEL-2026-00' + (db.bookings.length + 10),
+        benId,
+        requestedBy: 'Segreteria Telefonica',
+        kind,
+        subtypeLabel,
+        status: 'confermata',
+        time: '17:00',
+        pickup: ben.address,
+        dropoff: kind === 'domiciliare' ? ben.address : notes,
+        notes,
+        wheelchair: ben.wheelchair,
+        operatorId: null,
+        vehicleId: null,
+        amountCents: 2000,
+        paymentMethod: 'wallet',
+        paymentStatus: pay
+      });
+      saveDb();
+      closeModal();
+      ui.adminPage = 'bookings';
+      render();
+      showToast('Prenotazione telefonica registrata e pronta da assegnare!');
+    }
+
+    function openLinkCfModal() {
+      const m = document.getElementById('modal-root');
+      m.classList.remove('hidden');
+      m.innerHTML = `
+        <div class="bg-white border border-slate-200 rounded-3xl w-full max-w-md p-6 shadow-2xl space-y-3">
+          <div class="flex justify-between items-center border-b border-slate-200 pb-2">
+            <h3 class="text-base font-black">🔗 Nuovo o Collega Assistito tramite CF</h3>
+            <button onclick="closeModal()" class="font-black">✕</button>
+          </div>
+          <p class="text-slate-600">Se il Codice Fiscale esiste già (es. caricato dalla RSA o da un familiare), la scheda viene <strong>collegata senza duplicare dati o borsellino</strong>.</p>
+          <input id="link-cf" type="text" maxlength="16" value="BRMGPP48M10F205P" placeholder="Codice Fiscale" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-300 font-mono font-bold uppercase" />
+          <input id="link-name" type="text" value="Giuseppe Brambilla" placeholder="Nome e Cognome (se nuovo)" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-300 font-semibold" />
+          <button onclick="execLinkCf()" class="w-full py-2.5 rounded-xl bg-sky-800 text-white font-extrabold">Salva / Collega Scheda</button>
+        </div>
+      `;
+    }
+
+    function execLinkCf() {
+      const cf = document.getElementById('link-cf').value.trim().toUpperCase();
+      const full = document.getElementById('link-name').value.trim();
+      const existing = db.beneficiaries.find(b => b.cf === cf);
+      const roleMap = { caregiver: '👨‍👩‍👧 Familiare', paziente: '🙋 Paziente Autonomo', rsa: '🏢 Ospite RSA' };
+      if (existing) {
+        if (!existing.links.some(l => l.account === ui.clientAccount)) {
+          existing.links.push({ account: ui.clientAccount, roleLabel: roleMap[ui.clientAccount] });
+        }
+        saveDb();
+        closeModal();
+        render();
+        showToast('🔗 Paziente esistente collegato alla tua bacheca senza duplicati!');
+      } else if (full) {
+        const parts = full.split(' ');
+        db.beneficiaries.push({
+          id: 'ben-' + (db.beneficiaries.length + 10),
+          firstName: parts[0],
+          lastName: parts.slice(1).join(' ') || 'Assistito',
+          cf: cf || 'NUOVOCF00A01F205X',
+          dob: '1945-05-10',
+          address: 'Milano (MI)',
+          wheelchair: false,
+          walker: false,
+          companion: false,
+          notes: 'Nuovo profilo registrato.',
+          walletCents: 0,
+          convEnte: null,
+          convLimit: 0,
+          convUsed: 0,
+          emergencyName: 'Contatto Familiare',
+          emergencyPhone: '+39 340 1234567',
+          links: [{ account: ui.clientAccount, roleLabel: roleMap[ui.clientAccount] }]
+        });
+        saveDb();
+        closeModal();
+        render();
+        showToast('✅ Nuova scheda assistito creata!');
+      }
+    }
+
+    function openBookServiceModal(benId) {
+      const ben = getBen(benId);
+      const m = document.getElementById('modal-root');
+      m.classList.remove('hidden');
+      m.innerHTML = `
+        <div class="bg-white border border-slate-200 rounded-3xl w-full max-w-lg p-6 shadow-2xl space-y-3">
+          <div class="flex justify-between items-start border-b border-slate-200 pb-2">
+            <div>
+              <span class="font-extrabold text-sky-700 uppercase">Presidio Socio-Assistenziale</span>
+              <h3 class="text-lg font-black">Prenota Servizio per ${ben.firstName} ${ben.lastName}</h3>
+            </div>
+            <button onclick="closeModal()" class="font-black">✕</button>
+          </div>
+
+          <button onclick="createClientBooking('${ben.id}', 'corsa', '🚗 Accompagnami', 'Ospedale / Centro Terapie')" class="w-full p-3.5 rounded-2xl border border-slate-200 hover:border-sky-700 text-left space-y-1">
+            <div class="font-black text-sm">🚗 Accompagnami</div>
+            <div class="text-slate-600">Visite mediche, dialisi, centri diurni con mezzo attrezzato e rampa</div>
+          </button>
+
+          <button onclick="createClientBooking('${ben.id}', 'pratiche', '📋 Disbrigo Pratiche & Presidi', 'Consegna farmaci e presidi medici a domicilio')" class="w-full p-3.5 rounded-2xl border border-slate-200 hover:border-indigo-600 text-left space-y-1">
+            <div class="font-black text-sm">📋 Disbrigo Pratiche Sanitarie & Presidi</div>
+            <div class="text-slate-600">Trasporto farmaci urgenti, presidi medici, bombole, ricette e referti</div>
+          </button>
+
+          <div class="p-3.5 rounded-2xl border border-slate-200 space-y-2">
+            <div class="font-black text-sm">🏠 Assistenza & Servizi a Domicilio</div>
+            <div class="text-slate-600">Tocca la figura professionale che desideri prenotare:</div>
+            <div class="flex flex-wrap gap-1.5">
+              ${[
+                '🏡 Servizio Domiciliare',
+                '🩺 Operatore OSA / OSS',
+                '🏠 Badante',
+                '🤝 Operatore di Compagnia',
+                '🧸 Babysitter'
+              ].map(role => `
+                <button onclick="createClientBooking('${ben.id}', 'domiciliare', '${role}', 'Intervento domiciliare: ${role}')" class="px-2.5 py-1.5 rounded-xl bg-emerald-100 hover:bg-emerald-700 hover:text-white text-emerald-900 font-bold transition">
+                  ${role}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function createClientBooking(benId, kind, subtypeLabel, notes) {
+      const ben = getBen(benId);
+      const who = ui.clientAccount === 'rsa' ? 'RSA Villa Serena' : ui.clientAccount === 'paziente' ? 'Pietro Verdi (Autonomo)' : 'Francesca Brambilla';
+      db.bookings.unshift({
+        id: 'bk-' + (db.bookings.length + 20),
+        code: 'WEB-2026-00' + (db.bookings.length + 20),
+        benId,
+        requestedBy: who,
+        kind,
+        subtypeLabel,
+        status: 'in_attesa',
+        time: '15:30',
+        pickup: ben.address,
+        dropoff: kind === 'domiciliare' ? ben.address : 'Struttura Sanitaria / Farmacia',
+        notes,
+        wheelchair: ben.wheelchair,
+        operatorId: null,
+        vehicleId: null,
+        amountCents: 2400,
+        paymentMethod: 'wallet',
+        paymentStatus: 'Wallet / Convenzione'
+      });
+      saveDb();
+      closeModal();
+      ui.clientTab = 'bookings';
+      render();
+      showToast('Richiesta "' + subtypeLabel + '" inviata! Passa su "1. Gestionale Amministrazione" in alto per vederla in Triage.');
+    }
+
+    function openTopupModal(benId) {
+      const b = getBen(benId);
+      const m = document.getElementById('modal-root');
+      m.classList.remove('hidden');
+      m.innerHTML = `
+        <div class="bg-white border border-slate-200 rounded-3xl w-full max-w-sm p-6 shadow-2xl space-y-4">
+          <div class="flex justify-between items-center border-b border-slate-200 pb-2">
+            <h3 class="text-base font-black">💳 Ricarica Cashless — ${b.firstName}</h3>
+            <button onclick="closeModal()" class="font-black">✕</button>
+          </div>
+          <p class="text-slate-600">Saldo attuale: <strong>${eur(b.walletCents)}</strong> (Zero contanti: solo Carta/POS o Bonifico).</p>
+          <div class="grid grid-cols-3 gap-2">
+            <button onclick="doTopup('${b.id}', 2000)" class="py-2.5 rounded-xl bg-emerald-600 text-white font-black">+ € 20</button>
+            <button onclick="doTopup('${b.id}', 5000)" class="py-2.5 rounded-xl bg-emerald-600 text-white font-black">+ € 50</button>
+            <button onclick="doTopup('${b.id}', 10000)" class="py-2.5 rounded-xl bg-emerald-600 text-white font-black">+ € 100</button>
+          </div>
+        </div>
+      `;
+    }
+
+    function doTopup(benId, cents) {
+      const b = getBen(benId);
+      b.walletCents += cents;
+      saveDb();
+      closeModal();
+      render();
+      showToast('Accreditati ' + eur(cents) + ' sul borsellino di ' + b.firstName + ' ' + b.lastName + '!');
+    }
+
+    function toggleVehicle(vehId) {
+      const v = getVeh(vehId);
+      v.status = v.status === 'active' ? 'maintenance' : 'active';
+      saveDb();
+      render();
+      showToast('Stato veicolo ' + v.plate + ' aggiornato.');
+    }
+
+    function saveHotline() {
+      db.coopName = document.getElementById('cfg-name').value.trim() || db.coopName;
+      db.hotline = document.getElementById('cfg-phone').value.trim() || db.hotline;
+      saveDb();
+      render();
+      showToast('Numero Hotline aggiornato in tempo reale su tutte le App (' + db.hotline + ')!');
+    }
+
+    function sendChat(bkId, sender, role, inputId) {
+      const el = document.getElementById(inputId);
+      const txt = el.value.trim();
+      if (!txt) return;
+      if (!db.chats[bkId]) db.chats[bkId] = [];
+      const now = new Date().toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit' });
+      db.chats[bkId].push({ sender, role, text: txt, time: now });
+      saveDb();
+      render();
+    }
+
+    function operatorStart(bkId) {
+      const b = db.bookings.find(x => x.id === bkId);
+      b.status = 'in_corso';
+      saveDb();
+      render();
+      showToast('Check-in GPS registrato! Servizio ' + b.code + ' ora attivo.');
+    }
+
+    function operatorComplete(bkId) {
+      const b = db.bookings.find(x => x.id === bkId);
+      if (b.paymentMethod === 'pos') {
+        const m = document.getElementById('modal-root');
+        m.classList.remove('hidden');
+        m.innerHTML = `
+          <div class="bg-white border border-slate-200 rounded-3xl w-full max-w-sm p-6 shadow-2xl space-y-4">
+            <div class="flex justify-between items-center border-b border-slate-200 pb-2">
+              <h3 class="text-base font-black">💳 Chiusura & Incasso POS</h3>
+              <button onclick="closeModal()" class="font-black">✕</button>
+            </div>
+            <div class="p-3 rounded-2xl bg-sky-50 border border-sky-200 text-center">
+              <span class="font-bold text-sky-800 block">Importo da Transare sul POS Mobile</span>
+              <div class="text-2xl font-black mt-0.5">${eur(b.amountCents)}</div>
+            </div>
+            <div class="p-2.5 rounded-xl bg-amber-50 border border-amber-200 text-amber-900 font-bold">
+              🛡️ Politica Zero Contanti: accettare solo Carta/Bancomat su POS o scalare da Wallet.
+            </div>
+            <input id="pos-ref" type="text" placeholder="N° Scontrino POS (opzionale)" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-300" />
+            <button onclick="finalizeOperatorComplete('${b.id}', 'Saldato con POS a bordo')" class="w-full py-2.5 rounded-xl bg-emerald-600 text-white font-extrabold">
+              Conferma Incasso POS e Chiudi Servizio
+            </button>
+          </div>
+        `;
+      } else {
+        finalizeOperatorComplete(bkId, b.paymentStatus);
+      }
+    }
+
+    function finalizeOperatorComplete(bkId, payNote) {
+      const b = db.bookings.find(x => x.id === bkId);
+      b.status = 'completata';
+      b.paymentStatus = payNote;
+      saveDb();
+      closeModal();
+      render();
+      showToast('Servizio ' + b.code + ' completato e rendicontato nel Gestionale!');
+    }
+
+    function quickOperatorMsg(bkId, text) {
+      if (!db.chats[bkId]) db.chats[bkId] = [];
+      const now = new Date().toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit' });
+      db.chats[bkId].push({ sender: 'Operatore in Turno', role: 'operator', text, time: now });
+      saveDb();
+      showToast('Messaggio rapido inviato in Chat: "' + text + '"');
+    }
+
+    function render() {
+      updateHeaderButtons();
+      const root = document.getElementById('app-root');
+      if (ui.env === 'admin') root.innerHTML = renderAdmin();
+      else if (ui.env === 'client') root.innerHTML = renderClient();
+      else root.innerHTML = renderOperator();
+    }
+
+    render();
+  </script>
+</body>
+</html>
